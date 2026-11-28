@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:07+01:00",
+ "updated": "2026-11-29T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -2899,7 +2899,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-11-27T23:07:19.626Z",
+  "updated": "2026-11-28T23:07:22.694Z",
   "items": [
    {
     "id": "c8180ee1",
@@ -2922,19 +2922,6 @@
     "type": "Interro",
     "tracks": [
      "FISE"
-    ],
-    "status": "ok",
-    "detail": ""
-   },
-   {
-    "id": "399d9e9e",
-    "date": "2026-11-27",
-    "time": null,
-    "code": "POO",
-    "type": "Interro",
-    "tracks": [
-     "FISE",
-     "FISA"
     ],
     "status": "ok",
     "detail": ""
