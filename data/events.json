@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:07+01:00",
+ "updated": "2026-11-30T13:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -411,7 +411,7 @@
    "code": "TG",
    "title": "Théorie des Graphes",
    "type": "TD",
-   "room": "INFO 5 St-Simon",
+   "room": "TD 5 St-Simon",
    "groups": [
     "SI ING 1 FISE"
    ],
@@ -2931,7 +2931,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-11-30T12:07:22.902Z",
+  "updated": "2026-11-30T12:37:21.168Z",
   "items": [
    {
     "id": "c8180ee1",
