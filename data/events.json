@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:07+01:00",
+ "updated": "2026-11-30T10:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -614,7 +614,7 @@
    "code": "POO",
    "title": "Programmation orientée objet avancée",
    "type": "CM",
-   "room": "TD 5 St-Simon",
+   "room": "TD 3 St-Simon",
    "groups": [
     "SI ING 1 FISA",
     "SI ING 1 FISE"
@@ -646,7 +646,7 @@
    "code": "BD",
    "title": "Bases de données : conception et développement",
    "type": "CM",
-   "room": "TD 3 St-Simon",
+   "room": "INFO 2 St-Simon",
    "groups": [
     "SI ING 1 FISA",
     "SI ING 1 FISE"
@@ -695,7 +695,7 @@
    "code": "ANG1",
    "title": "Anglais",
    "type": "CM",
-   "room": "TD 6 St-Simon",
+   "room": "INFO 1 St-Simon",
    "groups": [
     "SI ING 1 FISA"
    ],
@@ -2899,7 +2899,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-11-30T09:07:24.072Z",
+  "updated": "2026-11-30T09:37:21.226Z",
   "items": [
    {
     "id": "c8180ee1",
