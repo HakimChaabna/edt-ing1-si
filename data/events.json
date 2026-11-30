@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:37+01:00",
+ "updated": "2026-11-30T13:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -721,6 +721,22 @@
    ]
   },
   {
+   "id": "ADE602d55504543323032362d323032372d34303637302d302d30",
+   "start": "2026-12-14T13:00:00+01:00",
+   "end": "2026-12-14T13:30:00+01:00",
+   "code": "",
+   "title": "WEBINAIRE MOBILITE INTERNATIONALE",
+   "type": "",
+   "room": "TD 3 St-Simon",
+   "groups": [
+    "SI ING 1 FISA",
+    "SI ING 2 FISA"
+   ],
+   "tracks": [
+    "FISA"
+   ]
+  },
+  {
    "id": "ADE602d55504543323032362d323032372d32323531332d302d30",
    "start": "2026-12-14T14:00:00+01:00",
    "end": "2026-12-14T18:00:00+01:00",
@@ -1163,6 +1179,22 @@
    ],
    "tracks": [
     "FISE"
+   ]
+  },
+  {
+   "id": "ADE602d55504543323032362d323032372d34303637332d302d30",
+   "start": "2027-01-20T14:00:00+01:00",
+   "end": "2027-01-20T16:00:00+01:00",
+   "code": "",
+   "title": "RENCONTRE MAITRE D'APPRENTISSAGE",
+   "type": "",
+   "room": "TD 3 St-Simon",
+   "groups": [
+    "SI ING 1 FISA",
+    "SI ING 2 FISA"
+   ],
+   "tracks": [
+    "FISA"
    ]
   },
   {
@@ -2899,7 +2931,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-11-30T09:37:21.226Z",
+  "updated": "2026-11-30T12:07:22.902Z",
   "items": [
    {
     "id": "c8180ee1",
