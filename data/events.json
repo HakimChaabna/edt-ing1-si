@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:04+01:00",
+ "updated": "2026-12-02T12:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -2880,7 +2880,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-01T23:04:17.573Z",
+  "updated": "2026-12-02T11:07:20.963Z",
   "items": [
    {
     "id": "c8180ee1",
@@ -2972,6 +2972,18 @@
     ],
     "status": "ok",
     "detail": "TP noté"
+   },
+   {
+    "id": "07a6c998",
+    "date": "2026-12-13",
+    "time": "23:59",
+    "code": "INFR",
+    "type": "À rendre",
+    "tracks": [
+     "FISE"
+    ],
+    "status": "ok",
+    "detail": "TP 7"
    }
   ],
   "changes": []
