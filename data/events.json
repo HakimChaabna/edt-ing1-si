@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:07+01:00",
+ "updated": "2026-12-03T16:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -503,6 +503,20 @@
    ],
    "tracks": [
     "FISA"
+   ]
+  },
+  {
+   "id": "ADE602d55504543323032362d323032372d34313138382d302d30",
+   "start": "2026-12-07T18:00:00+01:00",
+   "end": "2026-12-07T20:00:00+01:00",
+   "code": "",
+   "title": "Réunion mobilité internationale",
+   "type": "",
+   "room": "TD 5 St-Simon,Distanciel",
+   "groups": [],
+   "tracks": [
+    "FISA",
+    "FISE"
    ]
   },
   {
@@ -2880,7 +2894,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-02T14:07:26.310Z",
+  "updated": "2026-12-03T15:37:23.532Z",
   "items": [
    {
     "id": "c8180ee1",
