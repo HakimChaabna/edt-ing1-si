@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:37+01:00",
+ "updated": "2026-12-07T12:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -723,7 +723,7 @@
    "code": "INFR",
    "title": "Introduction à l'infrastructure système et réseau",
    "type": "TP",
-   "room": "INFO 6 St-Simon",
+   "room": "INFO 3 St-Simon",
    "groups": [
     "SI ING 1 FISA"
    ],
@@ -2828,7 +2828,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-07T10:37:19.941Z",
+  "updated": "2026-12-07T11:07:20.340Z",
   "items": [
    {
     "id": "c8180ee1",
