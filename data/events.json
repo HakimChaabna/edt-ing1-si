@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:07+01:00",
+ "updated": "2026-12-07T11:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -689,7 +689,7 @@
    "code": "STAT",
    "title": "Statistiques Inférentielles",
    "type": "CM",
-   "room": "TD 5 St-Simon",
+   "room": "TD 3 St-Simon",
    "groups": [
     "SI ING 1 FISA",
     "SI ING 1 FISE"
@@ -738,7 +738,7 @@
    "code": "BD",
    "title": "Bases de données : conception et développement",
    "type": "CM",
-   "room": "TD 5 St-Simon",
+   "room": "INFO 2 St-Simon",
    "groups": [
     "SI ING 1 FISA",
     "SI ING 1 FISE"
@@ -2828,7 +2828,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-07T10:07:21.873Z",
+  "updated": "2026-12-07T10:37:19.941Z",
   "items": [
    {
     "id": "c8180ee1",
