@@ -1,55 +1,10 @@
 {
- "updated": "2026-12-08T12:07+01:00",
+ "updated": "2026-12-09T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d32303435362d302d32",
-   "start": "2026-11-17T09:00:00+01:00",
-   "end": "2026-11-17T13:00:00+01:00",
-   "code": "ANG1",
-   "title": "Anglais",
-   "type": "CM",
-   "room": "INFO 1 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d33353336312d302d30",
-   "start": "2026-11-17T14:00:00+01:00",
-   "end": "2026-11-17T16:00:00+01:00",
-   "code": "",
-   "title": "Atelier CFA Numia -Systèmes d'information - Recherche d'entreprise",
-   "type": "",
-   "room": "INFO 6 St-Simon",
-   "groups": [
-    "SI ING 1 FISA"
-   ],
-   "tracks": [
-    "FISA"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32313834332d302d31",
-   "start": "2026-11-17T14:00:00+01:00",
-   "end": "2026-11-17T18:00:00+01:00",
-   "code": "TG",
-   "title": "Théorie des Graphes",
-   "type": "CM",
-   "room": "INFO 2 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d32313831322d302d31",
    "start": "2026-11-18T09:00:00+01:00",
@@ -2844,7 +2799,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-08T11:07:13.098Z",
+  "updated": "2026-12-08T23:07:27.232Z",
   "items": [
    {
     "id": "c8180ee1",
@@ -2871,32 +2826,6 @@
     ],
     "status": "ok",
     "detail": ""
-   },
-   {
-    "id": "b15ae959",
-    "date": "2026-12-07",
-    "time": null,
-    "code": "MATH",
-    "type": "Interro",
-    "tracks": [
-     "FISE",
-     "FISA"
-    ],
-    "status": "ok",
-    "detail": "Projections orthogonales + fonctions"
-   },
-   {
-    "id": "5f1851ce",
-    "date": "2026-12-07",
-    "time": null,
-    "code": "MATH",
-    "type": "À préparer",
-    "tracks": [
-     "FISE",
-     "FISA"
-    ],
-    "status": "ok",
-    "detail": "Exos 1 et 3 fonctions"
    },
    {
     "id": "677e094e",
