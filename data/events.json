@@ -1,40 +1,10 @@
 {
- "updated": "2026-12-09T00:07+01:00",
+ "updated": "2026-12-10T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d32313831322d302d31",
-   "start": "2026-11-18T09:00:00+01:00",
-   "end": "2026-11-18T13:00:00+01:00",
-   "code": "INFR",
-   "title": "Introduction à l'infrastructure système et réseau",
-   "type": "TD",
-   "room": "INFO 1 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32333433322d302d30",
-   "start": "2026-11-18T14:00:00+01:00",
-   "end": "2026-11-18T18:00:00+01:00",
-   "code": "TG",
-   "title": "Théorie des Graphes",
-   "type": "TD",
-   "room": "TD 3 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d383338342d302d32",
    "start": "2026-11-19T09:00:00+01:00",
@@ -2799,7 +2769,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-08T23:07:27.232Z",
+  "updated": "2026-12-09T23:07:23.151Z",
   "items": [
    {
     "id": "c8180ee1",
