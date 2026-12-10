@@ -1,40 +1,10 @@
 {
- "updated": "2026-12-10T16:37+01:00",
+ "updated": "2026-12-11T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d383338342d302d32",
-   "start": "2026-11-19T09:00:00+01:00",
-   "end": "2026-11-19T13:00:00+01:00",
-   "code": "BD",
-   "title": "Bases de données : conception et développement",
-   "type": "CM",
-   "room": "INFO 2 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32313736382d302d32",
-   "start": "2026-11-19T14:00:00+01:00",
-   "end": "2026-11-19T18:00:00+01:00",
-   "code": "ESP1",
-   "title": "Seconde langue vivante au choix",
-   "type": "CM",
-   "room": "TD 6 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31383735312d302d30",
    "start": "2026-11-23T09:00:00+01:00",
@@ -2784,21 +2754,8 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-09T23:07:23.151Z",
+  "updated": "2026-12-10T23:07:21.709Z",
   "items": [
-   {
-    "id": "c8180ee1",
-    "date": "2026-12-09",
-    "time": null,
-    "code": "STAT",
-    "type": "Interro",
-    "tracks": [
-     "FISE",
-     "FISA"
-    ],
-    "status": "ok",
-    "detail": "Chapitre 1 (ajustement exponentiel), Chapitre 2 jusqu'à fonction de repartition"
-   },
    {
     "id": "b679048b",
     "date": "2026-12-15",
