@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:07+01:00",
+ "updated": "2026-12-11T15:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -741,8 +741,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d35313535372d302d30",
@@ -760,8 +759,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d32323437342d302d33",
@@ -918,8 +916,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d35313534392d302d30",
@@ -937,8 +934,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d31383436362d302d32",
@@ -1098,8 +1094,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d35313534332d302d30",
@@ -1117,8 +1112,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333934382d302d30",
@@ -1136,8 +1130,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333934322d302d30",
@@ -1155,8 +1148,7 @@
     "FISA",
     "FISE"
    ],
-   "exam": true,
-   "tbc": true
+   "exam": true
   },
   {
    "id": "ADE602d55504543323032362d323032372d32313233322d302d31",
@@ -2754,7 +2746,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-11T12:07:21.704Z",
+  "updated": "2026-12-11T14:37:19.592Z",
   "items": [
    {
     "id": "b679048b",
