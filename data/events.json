@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:07+01:00",
+ "updated": "2026-12-11T10:37+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -727,8 +727,8 @@
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333934392d302d30",
-   "start": "2027-01-06T09:00:00+01:00",
-   "end": "2027-01-06T11:00:00+01:00",
+   "start": "2027-01-06T09:30:00+01:00",
+   "end": "2027-01-06T11:30:00+01:00",
    "code": "POO",
    "title": "Programmation orientée objet avancée",
    "type": "Examen",
@@ -746,8 +746,8 @@
   },
   {
    "id": "ADE602d55504543323032362d323032372d35313535372d302d30",
-   "start": "2027-01-06T14:00:00+01:00",
-   "end": "2027-01-06T16:00:00+01:00",
+   "start": "2027-01-06T13:15:00+01:00",
+   "end": "2027-01-06T15:15:00+01:00",
    "code": "STAT",
    "title": "Statistiques Inférentielles",
    "type": "Examen",
@@ -904,8 +904,8 @@
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333935322d302d30",
-   "start": "2027-01-18T09:00:00+01:00",
-   "end": "2027-01-18T11:00:00+01:00",
+   "start": "2027-01-18T10:00:00+01:00",
+   "end": "2027-01-18T12:00:00+01:00",
    "code": "MATH",
    "title": "Mathématique pour l'ingénieur",
    "type": "Examen",
@@ -1084,8 +1084,8 @@
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333936322d302d30",
-   "start": "2027-02-02T09:00:00+01:00",
-   "end": "2027-02-02T11:00:00+01:00",
+   "start": "2027-02-02T10:00:00+01:00",
+   "end": "2027-02-02T12:00:00+01:00",
    "code": "DYN",
    "title": "Dynamique de groupe et communication",
    "type": "Examen",
@@ -1122,12 +1122,12 @@
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333934382d302d30",
-   "start": "2027-02-04T09:00:00+01:00",
-   "end": "2027-02-04T11:00:00+01:00",
+   "start": "2027-02-04T10:00:00+01:00",
+   "end": "2027-02-04T12:00:00+01:00",
    "code": "INFR",
    "title": "Introduction à l'infrastructure système et réseau",
    "type": "Examen",
-   "room": "Amphi B3 (A. Boulle)",
+   "room": "TD 5 St-Simon",
    "groups": [
     "SI ING 1 FISE",
     "SI ING 1 FISA"
@@ -1146,7 +1146,7 @@
    "code": "BD",
    "title": "Bases de données : conception et développement",
    "type": "Examen",
-   "room": "TD 3 St-Simon",
+   "room": "TD 5 St-Simon",
    "groups": [
     "SI ING 1 FISE",
     "SI ING 1 FISA"
@@ -2754,7 +2754,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-10T23:07:21.709Z",
+  "updated": "2026-12-11T09:37:20.553Z",
   "items": [
    {
     "id": "b679048b",
