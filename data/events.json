@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:37+01:00",
+ "updated": "2026-12-14T10:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -2746,7 +2746,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-11T14:37:19.592Z",
+  "updated": "2026-12-14T09:07:21.423Z",
   "items": [
    {
     "id": "b679048b",
@@ -2824,6 +2824,19 @@
     ],
     "status": "ok",
     "detail": ""
+   },
+   {
+    "id": "eee7450e",
+    "date": "2027-01-18",
+    "time": null,
+    "code": "MATH",
+    "type": "Interro",
+    "tracks": [
+     "FISE",
+     "FISA"
+    ],
+    "status": "ok",
+    "detail": "Au moins un exo de 8-9 point sur les intégrales"
    }
   ],
   "changes": []
