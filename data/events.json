@@ -1,42 +1,10 @@
 {
- "updated": "2026-12-14T11:37+01:00",
+ "updated": "2026-12-15T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d31383735312d302d30",
-   "start": "2026-11-23T09:00:00+01:00",
-   "end": "2026-11-23T13:00:00+01:00",
-   "code": "MATH",
-   "title": "Mathématique pour l'ingénieur",
-   "type": "TD",
-   "room": "TD 3 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32323531332d302d33",
-   "start": "2026-11-23T14:00:00+01:00",
-   "end": "2026-11-23T18:00:00+01:00",
-   "code": "TG",
-   "title": "Théorie des Graphes",
-   "type": "TD",
-   "room": "TD 3 St-Simon",
-   "groups": [
-    "SI ING 1 FISA"
-   ],
-   "tracks": [
-    "FISA"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31383334332d302d34",
    "start": "2026-11-24T09:00:00+01:00",
@@ -2746,7 +2714,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-14T10:37:20.252Z",
+  "updated": "2026-12-14T23:07:19.172Z",
   "items": [
    {
     "id": "b679048b",
@@ -2799,18 +2767,6 @@
     ],
     "status": "ok",
     "detail": "TP noté"
-   },
-   {
-    "id": "07a6c998",
-    "date": "2026-12-13",
-    "time": "23:59",
-    "code": "INFR",
-    "type": "À rendre",
-    "tracks": [
-     "FISE"
-    ],
-    "status": "ok",
-    "detail": "TP 7"
    },
    {
     "id": "3fb76ea4",
