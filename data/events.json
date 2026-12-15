@@ -1,44 +1,10 @@
 {
- "updated": "2026-12-15T12:07+01:00",
+ "updated": "2026-12-16T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d31383334332d302d34",
-   "start": "2026-11-24T09:00:00+01:00",
-   "end": "2026-11-24T13:00:00+01:00",
-   "code": "DYN",
-   "title": "Dynamique de groupe et communication",
-   "type": "CM",
-   "room": "TD 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d31383232322d302d35",
-   "start": "2026-11-24T14:00:00+01:00",
-   "end": "2026-11-24T18:00:00+01:00",
-   "code": "DD1",
-   "title": "Introduction au développement durable",
-   "type": "CM",
-   "room": "TD 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISE",
-    "SI ING 1 FISA"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31383633342d302d32",
    "start": "2026-11-25T09:00:00+01:00",
@@ -2714,7 +2680,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-15T11:07:19.114Z",
+  "updated": "2026-12-15T23:07:20.021Z",
   "items": [
    {
     "id": "b679048b",
