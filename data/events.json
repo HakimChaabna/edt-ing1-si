@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:07+01:00",
+ "updated": "2026-12-16T16:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -1047,6 +1047,26 @@
     "FISE"
    ],
    "exam": true
+  },
+  {
+   "id": "ADE602d55504543323032362d323032372d34333831372d302d30",
+   "start": "2027-02-02T16:30:00+01:00",
+   "end": "2027-02-02T18:30:00+01:00",
+   "code": "",
+   "title": "Mobilité internationale - Présentation université Ouro Preto (Brésil)",
+   "type": "",
+   "room": "Distanciel",
+   "groups": [
+    "SI ING 1 FISA",
+    "SI ING 1 FISE",
+    "SI ING 2 FISE",
+    "ITS ING 1 FISA",
+    "ITS ING 1 FISE"
+   ],
+   "tracks": [
+    "FISA",
+    "FISE"
+   ]
   },
   {
    "id": "ADE602d55504543323032362d323032372d36333934382d302d30",
@@ -2680,7 +2700,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-15T23:07:20.021Z",
+  "updated": "2026-12-16T15:07:22.516Z",
   "items": [
    {
     "id": "b679048b",
