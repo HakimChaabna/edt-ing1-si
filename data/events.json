@@ -1,42 +1,10 @@
 {
- "updated": "2026-12-16T17:07+01:00",
+ "updated": "2026-12-17T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d31383633342d302d32",
-   "start": "2026-11-25T09:00:00+01:00",
-   "end": "2026-11-25T13:00:00+01:00",
-   "code": "LOG1",
-   "title": "Logique 1",
-   "type": "CM",
-   "room": "TD 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d31303930332d302d34",
-   "start": "2026-11-25T14:00:00+01:00",
-   "end": "2026-11-25T18:00:00+01:00",
-   "code": "POO",
-   "title": "Programmation orientée objet avancée",
-   "type": "CM",
-   "room": "TD 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d32323437302d302d32",
    "start": "2026-11-26T09:00:00+01:00",
@@ -2700,34 +2668,8 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-16T16:07:24.767Z",
+  "updated": "2026-12-16T23:07:23.636Z",
   "items": [
-   {
-    "id": "b679048b",
-    "date": "2026-12-15",
-    "time": null,
-    "code": "DYN",
-    "type": "Interro",
-    "tracks": [
-     "FISE",
-     "FISA"
-    ],
-    "status": "ok",
-    "detail": ""
-   },
-   {
-    "id": "677e094e",
-    "date": "2026-12-15",
-    "time": null,
-    "code": "LOG1",
-    "type": "Interro",
-    "tracks": [
-     "FISE",
-     "FISA"
-    ],
-    "status": "ok",
-    "detail": ""
-   },
    {
     "id": "238fac83",
     "date": "2027-01-05",
