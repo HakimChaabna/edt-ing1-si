@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:07+01:00",
+ "updated": "2026-12-26T10:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
@@ -2469,7 +2469,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-25T23:07:25.710Z",
+  "updated": "2026-12-26T09:07:23.742Z",
   "items": [
    {
     "id": "238fac83",
@@ -2509,6 +2509,18 @@
     ],
     "status": "ok",
     "detail": "Au moins un exo de 8-9 point sur les intégrales"
+   },
+   {
+    "id": "58ee1470",
+    "date": "2027-01-11",
+    "time": null,
+    "code": "TG",
+    "type": "Interro",
+    "tracks": [
+     "FISE"
+    ],
+    "status": "ok",
+    "detail": "CC2"
    }
   ],
   "changes": []
