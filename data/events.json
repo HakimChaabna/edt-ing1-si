@@ -1,57 +1,10 @@
 {
- "updated": "2026-12-26T10:07+01:00",
+ "updated": "2026-12-29T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d31383735312d302d33",
-   "start": "2026-12-07T09:00:00+01:00",
-   "end": "2026-12-07T13:00:00+01:00",
-   "code": "MATH",
-   "title": "Mathématique pour l'ingénieur",
-   "type": "TD",
-   "room": "TD 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32323531332d302d32",
-   "start": "2026-12-07T14:00:00+01:00",
-   "end": "2026-12-07T18:00:00+01:00",
-   "code": "TG",
-   "title": "Théorie des Graphes",
-   "type": "TD",
-   "room": "INFO 4 St-Simon",
-   "groups": [
-    "SI ING 1 FISA"
-   ],
-   "tracks": [
-    "FISA"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d34313138382d302d30",
-   "start": "2026-12-07T18:00:00+01:00",
-   "end": "2026-12-07T20:00:00+01:00",
-   "code": "",
-   "title": "Réunion mobilité internationale",
-   "type": "",
-   "room": "Distanciel",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31383334332d302d32",
    "start": "2026-12-08T09:00:00+01:00",
@@ -2469,7 +2422,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-26T09:07:23.742Z",
+  "updated": "2026-12-28T23:07:23.538Z",
   "items": [
    {
     "id": "238fac83",
