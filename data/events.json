@@ -1,42 +1,10 @@
 {
- "updated": "2026-12-31T00:07+01:00",
+ "updated": "2027-01-01T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d32323437302d302d31",
-   "start": "2026-12-10T09:00:00+01:00",
-   "end": "2026-12-10T13:00:00+01:00",
-   "code": "INFR",
-   "title": "Introduction à l'infrastructure système et réseau",
-   "type": "TD",
-   "room": "INFO 1 St-Simon",
-   "groups": [
-    "SI ING 1 FISA"
-   ],
-   "tracks": [
-    "FISA"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d32313033382d302d33",
-   "start": "2026-12-10T14:00:00+01:00",
-   "end": "2026-12-10T18:00:00+01:00",
-   "code": "BD",
-   "title": "Bases de données : conception et développement",
-   "type": "CM",
-   "room": "INFO 2 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31323032392d302d31",
    "start": "2026-12-11T09:00:00+01:00",
@@ -2354,7 +2322,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-30T23:07:20.710Z",
+  "updated": "2026-12-31T23:07:20.752Z",
   "items": [
    {
     "id": "238fac83",
