@@ -1,42 +1,10 @@
 {
- "updated": "2027-01-01T00:07+01:00",
+ "updated": "2027-01-02T00:07+01:00",
  "tracks": [
   "FISA",
   "FISE"
  ],
  "events": [
-  {
-   "id": "ADE602d55504543323032362d323032372d31323032392d302d31",
-   "start": "2026-12-11T09:00:00+01:00",
-   "end": "2026-12-11T13:00:00+01:00",
-   "code": "SIR1",
-   "title": "Projet SI Résilient, Innovant, Utile et Sobre 2",
-   "type": "CM",
-   "room": "INFO 6 St-Simon,INFO 5 St-Simon",
-   "groups": [
-    "SI ING 1 FISA",
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISA",
-    "FISE"
-   ]
-  },
-  {
-   "id": "ADE602d55504543323032362d323032372d31303930332d302d31",
-   "start": "2026-12-11T13:45:00+01:00",
-   "end": "2026-12-11T17:45:00+01:00",
-   "code": "POO",
-   "title": "Programmation orientée objet avancée",
-   "type": "CM",
-   "room": "INFO 2 St-Simon",
-   "groups": [
-    "SI ING 1 FISE"
-   ],
-   "tracks": [
-    "FISE"
-   ]
-  },
   {
    "id": "ADE602d55504543323032362d323032372d31383735312d302d32",
    "start": "2026-12-14T09:00:00+01:00",
@@ -2322,7 +2290,7 @@
   }
  ],
  "homework": {
-  "updated": "2026-12-31T23:07:20.752Z",
+  "updated": "2027-01-01T23:07:20.541Z",
   "items": [
    {
     "id": "238fac83",
